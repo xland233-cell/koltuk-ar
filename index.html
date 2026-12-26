@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Koltuğu odanda gör</title>
+<link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"./three/three.module.js","three/addons/":"./three/addons/"}}</script>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:#e4dfe4;color:#2b1630;font:17px/1.45 system-ui,sans-serif}
+header{background:#3a1d3d;color:#fff;padding:14px 16px}h1{font-size:21px;line-height:1.2;margin:0}#olcu{margin:2px 0 0}
+main{position:relative}model-viewer{width:100%;height:100%;background:#e4dfe4}
+#durum{position:absolute;inset:0;margin:0;display:grid;place-content:center;text-align:center;padding:24px;pointer-events:none}
+footer{background:#fff;padding:14px 16px calc(14px + env(safe-area-inset-bottom));display:grid;gap:12px;justify-items:stretch}footer p{margin:0}
+button{font:700 18px system-ui,sans-serif;min-height:54px;border:0;border-radius:6px;background:#ffd23f;color:#2b1630;cursor:pointer}
+button:focus-visible{outline:3px solid #3a1d3d;outline-offset:2px}#kare{width:200px;justify-self:center}#kare svg{display:block;width:100%;height:auto}
+</style></head><body>
+<header><h1 id="ad">Koltuk</h1><p id="olcu"></p></header>
+<main><model-viewer id="mv" camera-controls touch-action="none" interaction-prompt="none" shadow-intensity="1" shadow-softness="0.8" tone-mapping="neutral" environment-image="neutral" camera-orbit="25deg 74deg auto" ar ar-modes="webxr quick-look" ar-scale="fixed" ar-placement="floor" alt="Koltuğun 3D modeli"><span slot="ar-button"></span></model-viewer>
+<p id="durum" role="status">Koltuk hazırlanıyor…</p></main>
+<footer><button id="ac" hidden>Odamda gör</button><p id="yazi"></p><div id="kare" hidden></div></footer>
+<script type="module" src="./ar.js"></script></body></html>
